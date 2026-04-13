@@ -134886,14 +134886,16 @@
 /turf/simulated/floor/wood,
 /area/horizon/command/heads/rd)
 "rRV" = (
-/obj/structure/closet/walllocker/medical/firstaid{
-	pixel_y = -32
+/obj/structure/railing/mapped{
+	dir = 1
 	},
-/obj/effect/floor_decal/industrial/outline/medical,
-/obj/effect/floor_decal/spline/plain{
-	dir = 4
+/obj/effect/floor_decal/corner/dark_green{
+	dir = 5
 	},
-/turf/simulated/floor/tiled/dark,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/turf/simulated/floor/tiled,
 /area/horizon/hallway/primary/deck_2/central)
 "rSg" = (
 /obj/machinery/papershredder{
@@ -146814,6 +146816,16 @@
 	},
 /turf/unsimulated/floor,
 /area/centcom/bar)
+"tue" = (
+/obj/effect/floor_decal/corner/dark_green{
+	dir = 6
+	},
+/obj/effect/floor_decal/industrial/outline/medical,
+/obj/structure/closet/walllocker/medical/firstaid{
+	pixel_x = 32
+	},
+/turf/simulated/floor/tiled,
+/area/horizon/hallway/primary/deck_2/central)
 "tuh" = (
 /obj/item/storage/box/drinkingglasses{
 	pixel_x = -7;
@@ -164417,6 +164429,9 @@
 	dir = 8
 	},
 /obj/machinery/photocopier,
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
 /turf/simulated/floor/tiled,
 /area/horizon/command/bridge/controlroom)
 "vQy" = (
@@ -284890,9 +284905,9 @@ uan
 hIS
 hIS
 hIS
-rRV
+hIS
 mlB
-fNg
+rRV
 kaK
 oXJ
 icP
@@ -285656,7 +285671,7 @@ rTg
 vsP
 qSR
 lEW
-snv
+tue
 snv
 cQk
 foV
