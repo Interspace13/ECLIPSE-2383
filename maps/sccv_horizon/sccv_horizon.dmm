@@ -113127,7 +113127,7 @@
 	pixel_x = 6;
 	pixel_y = 7
 	},
-/obj/item/geiger,
+/obj/item/geiger/dosimeter,
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/engineering/reactor/indra/monitoring)
 "oWz" = (
